@@ -13,6 +13,7 @@ I create these games, songs, and poems as a way to vent, cope, and share.
 | App | What it is | Download |
 |---|---|---|
 | [Tony Ford's Swarm Surge](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge) | A free game for Windows, Linux, and Android | [v1.5.4](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge/releases/tag/v1.5.4) |
+| [Tony Ford's Crossroads Rites](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites) | A calm dark ritual puzzle game and The Wayfarer's Road story game, free to play | [Download on GitHub](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites/releases/tag/v4) |
 | [Tony Ford's Free KJV Bible](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible) | The full King James Bible, free and offline, with smart search | [v1.1.0](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible#downloads) |
 | [Tony Ford's Free Image Gallery](https://github.com/AWFordJr/tony-fords-free-image-gallery) | A free PHP and MySQL photo gallery with animated themes | [v1.0.0](https://github.com/AWFordJr/tony-fords-free-image-gallery/releases/tag/v1.0.0) |
 | [Tony Ford's Free Linux](https://sourceforge.net/projects/tony-fords-free-linux/) | A free Linux for your PC | [SourceForge](https://sourceforge.net/projects/tony-fords-free-linux/) |
