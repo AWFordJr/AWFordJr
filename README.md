@@ -27,7 +27,7 @@ I create these games, songs, and poems as a way to vent, cope, and share.
 | [Tony Ford's Free KJV Bible](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible) | The full King James Bible, free and offline, with smart search | [v1.1.0](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible#downloads) |
 | [Tony Ford's Free Image Gallery](https://github.com/AWFordJr/tony-fords-free-image-gallery) | A free PHP and MySQL photo gallery with animated themes | [v1.0.0](https://github.com/AWFordJr/tony-fords-free-image-gallery/releases/tag/v1.0.0) |
 | [Tony Ford's Free Linux](https://sourceforge.net/projects/tony-fords-free-linux/) | A free Linux for your PC | [SourceForge](https://sourceforge.net/projects/tony-fords-free-linux/) |
-| **Tony Ford's Free File Converter** | Converts audio and video between 35 formats (MP3, WAV, FLAC, OGG, WMA, MP4, MKV, AVI, WMV, FLV and more) at the highest quality | *Coming soon* |
+| [Tony Ford's Free File Converter](https://github.com/AWFordJr/Tony-Fords-Free-File-Converter) | Converts audio and video between 35 formats (MP3, WAV, FLAC, OGG, WMA, MP4, MKV, AVI, WMV, FLV and more) at the highest quality | *Coming soon* |
 
 More free apps are coming soon.
 
