@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Tony Ford: free content creator, songwriter and gamer" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://tonyford.us"><img src="https://img.shields.io/badge/Website-TonyFord.us-3daee9?style=for-the-badge&labelColor=31363b" alt="TonyFord.us"></a>
-  <a href="https://tonyford.us"><img src="https://img.shields.io/badge/Forums-Opening_Dec_2026-3daee9?style=for-the-badge&labelColor=31363b" alt="Forums opening December 2026"></a>
-  <img src="https://img.shields.io/badge/Everything-100%25_Free-3daee9?style=for-the-badge&labelColor=31363b" alt="Everything is free">
+  <a href="https://github.com/AWFordJr"><img src="assets/banner.png" alt="Tony Ford: free content creator, songwriter and gamer" width="100%"></a>
 </p>
 
 # Hi, I'm Anthony W. Ford, Jr. (Tony Ford) 👋
@@ -13,7 +7,7 @@
 **Free content creator, songwriter, and gamer.** I've been creating free content for over 20 years.
 *Because The Best Things In Life Are Free.*
 
-## 💬 My forums at [TonyFord.us](https://tonyford.us)
+## 💬 My forums at TonyFord.us
 
 My new **phpBB forums** open the **first week of December 2026** at **[TonyFord.us](https://tonyford.us)**.
 Come by for help with my apps and games, to share ideas, or just to talk.
@@ -67,4 +61,4 @@ Please only download my content from my GitHub pages, SourceForge, or [TonyFord.
 
 ---
 
-<p align="center"><sub>Because The Best Things In Life Are Free. · <a href="https://tonyford.us">TonyFord.us</a></sub></p>
+<p align="center"><sub>Because The Best Things In Life Are Free.</sub></p>
