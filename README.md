@@ -39,6 +39,20 @@ More free apps are coming soon.
 
 More free guides: [Tony Ford's Free Guides](https://github.com/AWFordJr/Tony-Fords-Free-Guides)
 
+## 🛠️ My Free Scripts
+
+| Script | What it is |
+|---|---|
+| [Guestbook Plus](https://github.com/AWFordJr/guestbook-plus-php) | A PHP guestbook with approval, smileys, and an owner sign-in |
+| [Visitor Stats](https://github.com/AWFordJr/visitor-stats-php) | A PHP visitor counter with a private stats panel and masked addresses |
+| [Guestbook Server](https://github.com/AWFordJr/guestbook-server-python) | A Python guestbook web server, standard library only |
+| [Visitor Stats Server](https://github.com/AWFordJr/visitor-stats-server-python) | A Python visitor counter and private stats server |
+| [Local Guestbook](https://github.com/AWFordJr/guestbook-local-html) | A single-file HTML guestbook that saves notes in this browser only |
+| [Local Visitor Counter](https://github.com/AWFordJr/visitor-counter-local-html) | A single-file HTML visitor counter that keeps counts in this browser only |
+| [R2 Page Builder and Site Publisher](https://github.com/AWFordJr/r2-site-publisher) | Build a simple static website and upload it to a Cloudflare R2 bucket |
+| [Hello Bot](https://github.com/AWFordJr/discord-hello-bot) | A tiny Discord slash-command bot in Python that says hello |
+| [VoiceRooms](https://github.com/AWFordJr/voicerooms-addon) | A free voice and text chat addon with categories and Google sign-in, for Python forums |
+
 ## 📜 Terms
 
 My content is freeware and proprietary (it is not open source):
