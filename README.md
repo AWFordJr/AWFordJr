@@ -18,6 +18,20 @@ I make nothing from my content. There are no sales, no ads, no donations, no tip
 
 I create these games, songs, and poems as a way to vent, cope, and share.
 
+## 🎵 My Free Music
+
+### The Weight of the Returning Shadow
+
+I made this album as 138 instrumentals in a style I call **Cinder Rite Clawhammer**. It’s slow and dark, with a woody, low-tuned banjo, heavy bass, and drones that leave room for each note. I wanted it to feel like a quiet ritual and the long walk home.
+
+<a href="https://github.com/AWFordJr/The-Weight-of-the-Returning-Shadow/releases/tag/v1.1.0"><img src="https://raw.githubusercontent.com/AWFordJr/The-Weight-of-the-Returning-Shadow/main/album-player.png" alt="The Windows album player with my portrait, track list, and playback controls" width="640"></a>
+
+The free Windows player comes with the whole album, about **7 hours and 50 minutes**. You can listen offline, shuffle, or repeat a track or the full album.
+
+[**Download the album player**](https://github.com/AWFordJr/The-Weight-of-the-Returning-Shadow/releases/tag/v1.1.0) · [About the album and sharing terms](https://github.com/AWFordJr/The-Weight-of-the-Returning-Shadow)
+
+**Music & Player Created By Anthony W. Ford, Jr. (Tony Ford) & AI Team**
+
 ## 📦 My Free Apps
 
 | App | What it is | Download |
