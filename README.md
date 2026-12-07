@@ -42,6 +42,7 @@ The free Windows player comes with the whole album, about **7 hours and 50 minut
 | [Tony Ford's Free Image Gallery](https://github.com/AWFordJr/tony-fords-free-image-gallery) | A free PHP and MySQL photo gallery with animated themes | [v1.0.0](https://github.com/AWFordJr/tony-fords-free-image-gallery/releases/tag/v1.0.0) |
 | [Tony Ford's Free Linux](https://sourceforge.net/projects/tony-fords-free-linux/) | A free Linux for your PC | [SourceForge](https://sourceforge.net/projects/tony-fords-free-linux/) |
 | [Tony Ford's Free File Converter](https://github.com/AWFordJr/Tony-Fords-Free-File-Converter) | Converts audio and video between 35 formats (MP3, WAV, FLAC, OGG, WMA, MP4, MKV, AVI, WMV, FLV and more) at the highest quality | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Free-File-Converter/releases/tag/v1.0.0) |
+| [Tony Ford's Free Music Player](https://github.com/AWFordJr/Tony-Fords-Free-Music-Player) | A compact offline Windows player for your own audio files, with search, shuffle, and repeat | [v1.0.1](https://github.com/AWFordJr/Tony-Fords-Free-Music-Player/releases/tag/v1.0.1) |
 
 More free apps are coming soon.
 
