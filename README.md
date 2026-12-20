@@ -7,10 +7,13 @@
 **Free content creator, songwriter, and gamer.** I've been creating free content for over 20 years.
 *Because The Best Things In Life Are Free.*
 
-## 💬 My forums at TonyFord.us
+## 🌐 My website: TonyFord.us
 
-My new **phpBB forums** open the **first week of December 2026** at **[TonyFord.us](https://tonyford.us)**.
-Come by for help with my apps and games, to share ideas, or just to talk.
+**[TonyFord.us](https://tonyford.us)** is my free website. It has my free apps, games, scripts, guides and music, all in one place. No ads, no accounts, no tracking.
+
+**Free in your browser:** [tonyford.us/free](https://tonyford.us/free/) has tools (QR codes, strong passwords, image resize, color chart, favicon maker, calculators and more) and games (chess, checkers, four in a row, snake, brick breaker, Star Guard, and the arcade). Everything runs in your own browser. Nothing is sent to me.
+
+**Game Guides:** simple step-by-step game help with our own pictures, on [TonyFord.us](https://tonyford.us).
 
 ## I make nothing from my content
 
@@ -43,6 +46,11 @@ The free Windows player comes with the whole album, about **7 hours and 50 minut
 | [Tony Ford's Free Linux](https://sourceforge.net/projects/tony-fords-free-linux/) | A free Linux for your PC | [SourceForge](https://sourceforge.net/projects/tony-fords-free-linux/) |
 | [Tony Ford's Free File Converter](https://github.com/AWFordJr/Tony-Fords-Free-File-Converter) | Converts audio and video between 35 formats (MP3, WAV, FLAC, OGG, WMA, MP4, MKV, AVI, WMV, FLV and more) at the highest quality | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Free-File-Converter/releases/tag/v1.0.0) |
 | [Tony Ford's Free Music Player](https://github.com/AWFordJr/Tony-Fords-Free-Music-Player) | A compact offline Windows player for your own audio files, with search, shuffle, and repeat | [v1.0.1](https://github.com/AWFordJr/Tony-Fords-Free-Music-Player/releases/tag/v1.0.1) |
+| [Tony Ford's Eclipse Relay](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay) | A free offline space arcade game for Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay/releases/tag/v1.0.0) |
+| [Tony Ford's PC Benchmark](https://github.com/AWFordJr/Tony-Fords-PC-Benchmark) | Benchmark, hardware viewer, stress tester and stream overlay for Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-PC-Benchmark/releases/tag/v1.0.0) |
+| [Tony Ford's Fortune Orb](https://github.com/AWFordJr/Tony-Fords-Fortune-Orb) | A just-for-fun talking crystal for yes-or-no questions, for Windows | [v1.0.1](https://github.com/AWFordJr/Tony-Fords-Fortune-Orb/releases/tag/v1.0.1) |
+| [Tony Ford's CloudFlare Server Panel](https://github.com/AWFordJr/Tony-Fords-CloudFlare-Server-Panel) | Host websites, apps and files from your own PC with Cloudflare Tunnel and R2, no open ports | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-CloudFlare-Server-Panel/releases/tag/v1.0.0) |
+| [Tony Ford's Quick Launch](https://github.com/AWFordJr/Tony-Fords-Quick-Launch) | A one-click menu for links, programs, folders, notes and reminders, for Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Quick-Launch/releases/tag/v1.0.0) |
 
 More free apps are coming soon.
 
@@ -51,6 +59,7 @@ More free apps are coming soon.
 | Guide | Description |
 |---|---|
 | [**Catch the Leak: Track Who Sells Your Email**](https://github.com/AWFordJr/Tony-Fords-Free-Guides/tree/main/Catch-the-Leak) | A free, simple PDF guide: give every company its own email address with a free catch-all (Cloudflare Email Routing) and see exactly who sold or shared your email. Made by Grok AI Pro from my prompts. |
+| [**Home Server, Your Way: Build Your Own Free Web Server with XAMPP + Cloudflare**](https://github.com/AWFordJr/Tony-Fords-Free-Guides/tree/main/Home-Server-Your-Way) | A free guide to run a website from your Windows PC with XAMPP and put it online safely with a free Cloudflare Tunnel. Made by Grok AI Pro from my prompts. |
 
 More free guides: [Tony Ford's Free Guides](https://github.com/AWFordJr/Tony-Fords-Free-Guides)
 
@@ -84,10 +93,9 @@ Please only download my content from my GitHub pages, SourceForge, or [TonyFord.
 
 ## 📫 Contact
 
-- Forums: [TonyFord.us](https://tonyford.us) *(opening the first week of December 2026)*
-- Email: awfordjr@gmail.com
+- Website: [TonyFord.us](https://tonyford.us) ([Contact page](https://tonyford.us/contact))
 - GitHub: https://github.com/AWFordJr
 
 ---
 
-<p align="center"><sub>Because The Best Things In Life Are Free.</sub></p>
+<p align="center"><sub>Because The Best Things In Life Are Free.<br>By Anthony W. Ford, Jr. (Tony Ford) &amp; AI Team</sub></p>
