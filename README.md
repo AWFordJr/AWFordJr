@@ -90,6 +90,15 @@ More free guides: [Tony Ford's Free Guides](https://github.com/AWFordJr/Tony-For
 | [Hello Bot](https://github.com/AWFordJr/discord-hello-bot) | A tiny Discord slash-command bot in Python that says hello |
 | [VoiceRooms](https://github.com/AWFordJr/voicerooms-addon) | A free voice and text chat addon with categories and Google sign-in, for Python forums |
 
+## 🧰 Free Lists, Layouts & Cheat Sheets
+
+| Repo | What it is |
+|---|---|
+| [Tony Ford's Free Software List](https://github.com/AWFordJr/Tony-Fords-Free-Software-List) | 55 truly free apps for Windows & Linux: no ads, no paid versions, no accounts. Each shows the paid app it replaces. |
+| [Tony Ford's Free Website Layouts](https://github.com/AWFordJr/Tony-Fords-Free-Website-Layouts) | 6 free website layouts, each in HTML, PHP and Python. Easy EDIT START/END spots, phone ready, no trackers. |
+| [Tony Ford's Cool Symbols](https://github.com/AWFordJr/Tony-Fords-Cool-Symbols) | 400+ copy & paste symbols plus a fancy text maker, in one offline page with no ads. |
+| [Tony Ford's Keyboard Shortcuts](https://github.com/AWFordJr/Tony-Fords-Keyboard-Shortcuts) | 116 keyboard shortcuts for Windows 11, Linux Mint, Ubuntu, browsers and typing, in plain words. Printable. |
+
 ## 📜 Terms
 
 My content is freeware and proprietary (it is not open source):
