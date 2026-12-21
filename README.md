@@ -71,8 +71,8 @@ More free apps are coming soon.
 
 | Guide | Description |
 |---|---|
-| [**Catch the Leak: Track Who Sells Your Email**](https://github.com/AWFordJr/Tony-Fords-Free-Guides/tree/main/Catch-the-Leak) | A free, simple PDF guide: give every company its own email address with a free catch-all (Cloudflare Email Routing) and see exactly who sold or shared your email. Made by Grok AI Pro from my prompts. |
-| [**Home Server, Your Way: Build Your Own Free Web Server with XAMPP + Cloudflare**](https://github.com/AWFordJr/Tony-Fords-Free-Guides/tree/main/Home-Server-Your-Way) | A free guide to run a website from your Windows PC with XAMPP and put it online safely with a free Cloudflare Tunnel. Made by Grok AI Pro from my prompts. |
+| [**Catch the Leak: Track Who Sells Your Email**](https://github.com/AWFordJr/Tony-Fords-Free-Guides/tree/main/Catch-the-Leak) | A free, simple PDF guide: give every company its own email address with a free catch-all (Cloudflare Email Routing) and see exactly who sold or shared your email. |
+| [**Home Server, Your Way: Build Your Own Free Web Server with XAMPP + Cloudflare**](https://github.com/AWFordJr/Tony-Fords-Free-Guides/tree/main/Home-Server-Your-Way) | A free guide to run a website from your Windows PC with XAMPP and put it online safely with a free Cloudflare Tunnel. |
 
 More free guides: [Tony Ford's Free Guides](https://github.com/AWFordJr/Tony-Fords-Free-Guides)
 
