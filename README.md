@@ -51,6 +51,7 @@ The free Windows player comes with the whole album, about **7 hours and 50 minut
 | [Tony Ford's Fortune Orb](https://github.com/AWFordJr/Tony-Fords-Fortune-Orb) | A just-for-fun talking crystal for yes-or-no questions, for Windows | [v1.0.1](https://github.com/AWFordJr/Tony-Fords-Fortune-Orb/releases/tag/v1.0.1) |
 | [Tony Ford's CloudFlare Server Panel](https://github.com/AWFordJr/Tony-Fords-CloudFlare-Server-Panel) | Host websites, apps and files from your own PC with Cloudflare Tunnel and R2, no open ports | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-CloudFlare-Server-Panel/releases/tag/v1.0.0) |
 | [Tony Ford's Quick Launch](https://github.com/AWFordJr/Tony-Fords-Quick-Launch) | A one-click menu for links, programs, folders, notes and reminders, for Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Quick-Launch/releases/tag/v1.0.0) |
+| [Tony Ford's Server Panel](https://github.com/AWFordJr/Tony-Fords-Server-Panel) | A free, simple control panel for your own Ubuntu server: domains with free HTTPS, firewall with safe mode, backups to Cloudflare R2, apps, 2FA. [Guides](https://tonyford.us/server-panel/) | [v1.3.0](https://github.com/AWFordJr/Tony-Fords-Server-Panel/releases/tag/v1.3.0) |
 
 More free apps are coming soon.
 
