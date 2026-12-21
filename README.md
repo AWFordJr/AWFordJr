@@ -35,23 +35,35 @@ The free Windows player comes with the whole album, about **7 hours and 50 minut
 
 **Music & Player Created By Anthony W. Ford, Jr. (Tony Ford) & AI Team**
 
+## 🎮 My Free Games
+
+| Game | What it is | Works on | Download |
+|---|---|---|---|
+| [Tony Ford's Swarm Surge](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge) | An offline top-down horde shooter with bosses, perks and daily runs | Windows, Linux, Android | [v1.5.4](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge/releases/tag/v1.5.4) |
+| [Tony Ford's Crossroads Rites](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites) | A calm dark ritual puzzle game and The Wayfarer's Road story game, set to my own music | Windows, Linux, Android | [v4](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites/releases/tag/v4) |
+| [Tony Ford's Eclipse Relay](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay) | An offline space arcade game with ships, wingmates and survival swarms | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay/releases/tag/v1.0.0) |
+
+More free games you can play right in your browser are at [tonyford.us/free](https://tonyford.us/free/).
+
 ## 📦 My Free Apps
 
-| App | What it is | Download |
-|---|---|---|
-| [Tony Ford's Swarm Surge](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge) | A free game for Windows, Linux, and Android | [v1.5.4](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge/releases/tag/v1.5.4) |
-| [Tony Ford's Crossroads Rites](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites) | A calm dark ritual puzzle game and The Wayfarer's Road story game, free to play | [Download on GitHub](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites/releases/tag/v4) |
-| [Tony Ford's Free KJV Bible](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible) | The full King James Bible, free and offline, with smart search | [v1.1.0](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible#downloads) |
-| [Tony Ford's Free Image Gallery](https://github.com/AWFordJr/tony-fords-free-image-gallery) | A free PHP and MySQL photo gallery with animated themes | [v1.0.0](https://github.com/AWFordJr/tony-fords-free-image-gallery/releases/tag/v1.0.0) |
-| [Tony Ford's Free Linux](https://sourceforge.net/projects/tony-fords-free-linux/) | A free Linux for your PC | [SourceForge](https://sourceforge.net/projects/tony-fords-free-linux/) |
-| [Tony Ford's Free File Converter](https://github.com/AWFordJr/Tony-Fords-Free-File-Converter) | Converts audio and video between 35 formats (MP3, WAV, FLAC, OGG, WMA, MP4, MKV, AVI, WMV, FLV and more) at the highest quality | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Free-File-Converter/releases/tag/v1.0.0) |
-| [Tony Ford's Free Music Player](https://github.com/AWFordJr/Tony-Fords-Free-Music-Player) | A compact offline Windows player for your own audio files, with search, shuffle, and repeat | [v1.0.1](https://github.com/AWFordJr/Tony-Fords-Free-Music-Player/releases/tag/v1.0.1) |
-| [Tony Ford's Eclipse Relay](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay) | A free offline space arcade game for Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay/releases/tag/v1.0.0) |
-| [Tony Ford's PC Benchmark](https://github.com/AWFordJr/Tony-Fords-PC-Benchmark) | Benchmark, hardware viewer, stress tester and stream overlay for Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-PC-Benchmark/releases/tag/v1.0.0) |
-| [Tony Ford's Fortune Orb](https://github.com/AWFordJr/Tony-Fords-Fortune-Orb) | A just-for-fun talking crystal for yes-or-no questions, for Windows | [v1.0.1](https://github.com/AWFordJr/Tony-Fords-Fortune-Orb/releases/tag/v1.0.1) |
-| [Tony Ford's CloudFlare Server Panel](https://github.com/AWFordJr/Tony-Fords-CloudFlare-Server-Panel) | Host websites, apps and files from your own PC with Cloudflare Tunnel and R2, no open ports | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-CloudFlare-Server-Panel/releases/tag/v1.0.0) |
-| [Tony Ford's Quick Launch](https://github.com/AWFordJr/Tony-Fords-Quick-Launch) | A one-click menu for links, programs, folders, notes and reminders, for Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Quick-Launch/releases/tag/v1.0.0) |
-| [Tony Ford's Server Panel](https://github.com/AWFordJr/Tony-Fords-Server-Panel) | A free, simple control panel for your own Ubuntu server: domains with free HTTPS, firewall with safe mode, backups to Cloudflare R2, apps, 2FA. [Guides](https://tonyford.us/server-panel/) | [v1.3.0](https://github.com/AWFordJr/Tony-Fords-Server-Panel/releases/tag/v1.3.0) |
+| App | What it is | Works on | Download |
+|---|---|---|---|
+| [Tony Ford's Free KJV Bible](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible) | The full King James Bible, free and offline, with smart search | Windows, Linux, Android | [v1.1.0](https://github.com/AWFordJr/Tony-Fords-Free-KJV-Bible#downloads) |
+| [Tony Ford's Free File Converter](https://github.com/AWFordJr/Tony-Fords-Free-File-Converter) | Converts audio and video between 35 formats (MP3, WAV, FLAC, OGG, MP4, MKV, AVI and more) at the highest quality | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Free-File-Converter/releases/tag/v1.0.0) |
+| [Tony Ford's Free Music Player](https://github.com/AWFordJr/Tony-Fords-Free-Music-Player) | A compact offline player for your own audio files, with search, shuffle and repeat | Windows | [v1.0.1](https://github.com/AWFordJr/Tony-Fords-Free-Music-Player/releases/tag/v1.0.1) |
+| [Tony Ford's PC Benchmark](https://github.com/AWFordJr/Tony-Fords-PC-Benchmark) | Benchmark, hardware viewer, stress tester and stream overlay | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-PC-Benchmark/releases/tag/v1.0.0) |
+| [Tony Ford's Quick Launch](https://github.com/AWFordJr/Tony-Fords-Quick-Launch) | A one-click menu for links, programs, folders, notes and reminders | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Quick-Launch/releases/tag/v1.0.0) |
+| [Tony Ford's Fortune Orb](https://github.com/AWFordJr/Tony-Fords-Fortune-Orb) | A just-for-fun talking crystal for yes-or-no questions | Windows | [v1.0.1](https://github.com/AWFordJr/Tony-Fords-Fortune-Orb/releases/tag/v1.0.1) |
+| [Tony Ford's Free Linux](https://sourceforge.net/projects/tony-fords-free-linux/) | A free Linux for your PC | PC | [SourceForge](https://sourceforge.net/projects/tony-fords-free-linux/) |
+
+## 🖥️ My Free Server and Website Tools
+
+| Tool | What it is | Works on | Download |
+|---|---|---|---|
+| [Tony Ford's Server Panel](https://github.com/AWFordJr/Tony-Fords-Server-Panel) | A simple control panel for your own server: domains with free HTTPS, firewall with safe mode, backups to Cloudflare R2, apps, 2FA. [Guides](https://tonyford.us/server-panel/) | Ubuntu server | [v1.3.0](https://github.com/AWFordJr/Tony-Fords-Server-Panel/releases/tag/v1.3.0) |
+| [Tony Ford's CloudFlare Server Panel](https://github.com/AWFordJr/Tony-Fords-CloudFlare-Server-Panel) | Host websites, apps and files from your own PC with Cloudflare Tunnel and R2, no open ports | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-CloudFlare-Server-Panel/releases/tag/v1.0.0) |
+| [Tony Ford's Free Image Gallery](https://github.com/AWFordJr/tony-fords-free-image-gallery) | A PHP and MySQL photo gallery with animated themes | PHP web host | [v1.0.0](https://github.com/AWFordJr/tony-fords-free-image-gallery/releases/tag/v1.0.0) |
 
 More free apps are coming soon.
 
