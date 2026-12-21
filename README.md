@@ -33,7 +33,7 @@ The free Windows player comes with the whole album, about **7 hours and 50 minut
 
 [**Download the album player**](https://github.com/AWFordJr/The-Weight-of-the-Returning-Shadow/releases/tag/v1.1.0) · [About the album and sharing terms](https://github.com/AWFordJr/The-Weight-of-the-Returning-Shadow)
 
-**Music & Player Created By Anthony W. Ford, Jr. (Tony Ford) & AI Team**
+**By Anthony W. Ford, Jr. (Tony Ford) & AI Team**
 
 ## 🎮 My Free Games
 
