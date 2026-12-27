@@ -39,6 +39,7 @@ The free Windows player comes with the whole album, about **7 hours and 50 minut
 
 | Game | What it is | Works on | Download |
 |---|---|---|---|
+| [Eeffoc's Kingdom (Demo)](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo) | A free raccoon town-building game with mini-games and my own music | Windows, Linux, Android | [Demo](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo) |
 | [Tony Ford's Swarm Surge](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge) | An offline top-down horde shooter with bosses, perks and daily runs | Windows, Linux, Android | [v1.5.4](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge/releases/tag/v1.5.4) |
 | [Tony Ford's Crossroads Rites](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites) | A calm dark ritual puzzle game and The Wayfarer's Road story game, set to my own music | Windows, Linux, Android | [v4](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites/releases/tag/v4) |
 | [Tony Ford's Eclipse Relay](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay) | An offline space arcade game with ships, wingmates and survival swarms | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay/releases/tag/v1.0.0) |
