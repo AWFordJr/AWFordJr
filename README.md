@@ -7,6 +7,14 @@
 **Free content creator, songwriter, and gamer.** I've been creating free content for over 20 years.
 *Because The Best Things In Life Are Free.*
 
+## 🦝 New: Eeffoc's Kingdom, free demo
+
+<a href="https://github.com/AWFordJr/Eeffocs-Kingdom-Demo"><img src="https://raw.githubusercontent.com/AWFordJr/Eeffocs-Kingdom-Demo/main/pictures/eeffocs-kingdom.jpg" alt="Eeffoc's Kingdom: Chief Eeffoc with his coffee and his Lady, beside their raccoon town" width="100%"></a>
+
+**My raccoon town-building game, with an attitude.** Build a painted town, put your raccoons to work, fight your way up the road, dig the mines, and play twelve small games on the couch with Chief Eeffoc and his Lady, all to my own banjo soundtrack. Or turn on **Auto Mode** and let Eeffoc build it while you watch.
+
+[**Get the free demo**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#get-the-demo) for Windows, Android and Linux · [What's new](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/blob/main/WHATS-NEW.md) · [Send me your ideas](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/issues)
+
 ## 🌐 My website: TonyFord.us
 
 **[TonyFord.us](https://tonyford.us)** is my free website. It has my free apps, games, scripts, guides and music, all in one place. No ads, no accounts, no tracking.
@@ -21,30 +29,30 @@ I make nothing from my content. There are no sales, no ads, no donations, no tip
 
 I create these games, songs, and poems as a way to vent, cope, and share.
 
+## 🎮 My Free Games
+
+| Game | What it is | Works on | Download |
+|---|---|---|---|
+| [Eeffoc's Kingdom (Demo)](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo) | A painted raccoon town-building game with bots, bandits, caves, fishing, twelve couch games and my own banjo soundtrack | Windows, Linux, Android | [v1.11.0](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#get-the-demo) |
+| [Tony Ford's Swarm Surge](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge) | An offline top-down horde shooter with bosses, perks and daily runs | Windows, Linux, Android | [v1.5.4](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge/releases/tag/v1.5.4) |
+| [Tony Ford's Crossroads Rites](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites) | A calm dark ritual puzzle game and The Wayfarer's Road story game, set to my own music | Windows, Linux, Android | [v4](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites/releases/tag/v4) |
+| [Tony Ford's Eclipse Relay](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay) | An offline space arcade game with ships, wingmates and survival swarms | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay/releases/tag/v1.0.0) |
+
+More free games you can play right in your browser are at [tonyford.us/free](https://tonyford.us/free/).
+
 ## 🎵 My Free Music
 
 ### The Weight of the Returning Shadow
 
 I made this album as 138 instrumentals in a style I call **Cinder Rite Clawhammer**. It’s slow and dark, with a woody, low-tuned banjo, heavy bass, and drones that leave room for each note. I wanted it to feel like a quiet ritual and the long walk home.
 
-<a href="https://github.com/AWFordJr/The-Weight-of-the-Returning-Shadow/releases/tag/v1.1.0"><img src="https://raw.githubusercontent.com/AWFordJr/The-Weight-of-the-Returning-Shadow/main/album-player.png" alt="The Windows album player with my portrait, track list, and playback controls" width="640"></a>
+<a href="https://github.com/AWFordJr/The-Weight-of-the-Returning-Shadow/releases/tag/v1.1.0"><img src="https://raw.githubusercontent.com/AWFordJr/The-Weight-of-the-Returning-Shadow/main/album-player.png" alt="The Windows album player with my portrait, track list, and playback controls" width="420"></a>
 
 The free Windows player comes with the whole album, about **7 hours and 50 minutes**. You can listen offline, shuffle, or repeat a track or the full album.
 
 [**Download the album player**](https://github.com/AWFordJr/The-Weight-of-the-Returning-Shadow/releases/tag/v1.1.0) · [About the album and sharing terms](https://github.com/AWFordJr/The-Weight-of-the-Returning-Shadow)
 
 **By Anthony W. Ford, Jr. (Tony Ford) & AI Team**
-
-## 🎮 My Free Games
-
-| Game | What it is | Works on | Download |
-|---|---|---|---|
-| [Eeffoc's Kingdom (Demo)](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo) | A free raccoon town-building game with mini-games and my own music | Windows, Linux, Android | [Demo](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo) |
-| [Tony Ford's Swarm Surge](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge) | An offline top-down horde shooter with bosses, perks and daily runs | Windows, Linux, Android | [v1.5.4](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge/releases/tag/v1.5.4) |
-| [Tony Ford's Crossroads Rites](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites) | A calm dark ritual puzzle game and The Wayfarer's Road story game, set to my own music | Windows, Linux, Android | [v4](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites/releases/tag/v4) |
-| [Tony Ford's Eclipse Relay](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay) | An offline space arcade game with ships, wingmates and survival swarms | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay/releases/tag/v1.0.0) |
-
-More free games you can play right in your browser are at [tonyford.us/free](https://tonyford.us/free/).
 
 ## 📦 My Free Apps
 
