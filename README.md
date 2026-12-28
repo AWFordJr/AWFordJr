@@ -13,7 +13,7 @@
 
 **My raccoon town-building game, with an attitude.** Build a painted town, put your raccoons to work, fight your way up the road, dig the mines, fish magic ponds, bring a tabby along, and play fifteen small games on the couch with Chief Eeffoc and his Lady, all to my own banjo soundtrack. Or turn on **Auto Mode** and let Eeffoc build it while you watch.
 
-**New in 1.12.0, the big one:** a pond that grows until you need TNT, pets you meet on the road, a gargoyle full of nuts, a much smarter Auto Mode, and three new couch games, Bible Trivia included.
+**New in 1.13.0:** a crew that digs right beside you, a crystal that breaks anything in one hit, and lost artifacts way down deep. **Also new this week:** a pond that grows until you need TNT, pets you meet on the road, a gargoyle full of nuts, a much smarter Auto Mode, and Bible Trivia on the couch.
 
 [**Get the free demo**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#get-the-demo) for Windows, Android and Linux · [What's new](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/blob/main/WHATS-NEW.md) · [Send me your ideas](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/issues)
 
@@ -35,7 +35,7 @@ I create these games, songs, and poems as a way to vent, cope, and share.
 
 | Game | What it is | Works on | Download |
 |---|---|---|---|
-| [Eeffoc's Kingdom (Demo)](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo) | A painted raccoon town-building game with bots, bandits, caves, fishing, pets, fifteen couch games and my own banjo soundtrack | Windows, Linux, Android | [v1.12.0](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#get-the-demo) |
+| [Eeffoc's Kingdom (Demo)](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo) | A painted raccoon town-building game with bots, bandits, caves, fishing, pets, fifteen couch games and my own banjo soundtrack | Windows, Linux, Android | [v1.13.0](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#get-the-demo) |
 | [Tony Ford's Swarm Surge](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge) | An offline top-down horde shooter with bosses, perks and daily runs | Windows, Linux, Android | [v1.5.4](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge/releases/tag/v1.5.4) |
 | [Tony Ford's Crossroads Rites](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites) | A calm dark ritual puzzle game and The Wayfarer's Road story game, set to my own music | Windows, Linux, Android | [v4](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites/releases/tag/v4) |
 | [Tony Ford's Eclipse Relay](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay) | An offline space arcade game with ships, wingmates and survival swarms | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay/releases/tag/v1.0.0) |
