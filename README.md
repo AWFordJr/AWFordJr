@@ -15,7 +15,7 @@
 
 **New in 1.14.0:** six neighbors with their own towns and shops, six machines to find that do the work for you, painted Coffee Creek, and five new couch games. **Eight of the twenty couch games are only found in Eeffoc's Kingdom, not on my website.**
 
-**It is a demo, and that is the point:** play it and tell me what you would add. Good ideas go in the game.
+**It is a demo, and that is the point:** play it, then [tell me what you think](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#played-it-tell-us-what-you-think) of the game and the music, and what you would add. Good ideas go in the game.
 
 [**Get the free demo**](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#get-the-demo) for Windows, Android and Linux · [What's new](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/blob/main/WHATS-NEW.md) · [Send me your ideas](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo/issues)
 
