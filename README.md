@@ -11,9 +11,9 @@
 
 <a href="https://github.com/AWFordJr/Eeffocs-Kingdom-Demo"><img src="https://raw.githubusercontent.com/AWFordJr/Eeffocs-Kingdom-Demo/main/pictures/eeffocs-kingdom.jpg" alt="Eeffoc's Kingdom: Chief Eeffoc with his coffee and his Lady, beside their raccoon town" width="100%"></a>
 
-**My raccoon town-building game, with an attitude.** Build a painted town, put your raccoons to work, fight your way up the road, dig the mines, fish magic ponds, trade with neighbors who run their own towns, bring a tabby along, and play twenty small games on the couch with Chief Eeffoc and his Lady, all to my own banjo soundtrack. Or turn on **Auto Mode** and let Eeffoc build it while you watch.
+**My raccoon town-building game, with an attitude.** Build a painted town, put your raccoons to work, fight your way up the road, dig the mines, fish magic ponds, trade with neighbors who run their own towns, bring a tabby along, and play thirty-four small games on the couch with Chief Eeffoc and his Lady, all to my own banjo soundtrack. Or turn on **Auto Mode** and let Eeffoc build it while you watch.
 
-**New in 1.14.0:** six neighbors with their own towns and shops, six machines to find that do the work for you, painted Coffee Creek, and five new couch games. **Eight of the twenty couch games are only found in Eeffoc's Kingdom, not on my website.**
+**New in 1.15.0:** a jukebox with my own songs in my own voice, fifteen new couch games, fishing at Coffee Creek, and much better mines with a groundhog who digs beside you. **Twenty-three of the thirty-four couch games are only found in Eeffoc's Kingdom, not on my website.**
 
 **It is a demo, and that is the point:** play it, then [tell me what you think](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#played-it-tell-us-what-you-think) of the game and the music, and what you would add. Good ideas go in the game.
 
@@ -37,7 +37,7 @@ I create these games, songs, and poems as a way to vent, cope, and share.
 
 | Game | What it is | Works on | Download |
 |---|---|---|---|
-| [Eeffoc's Kingdom (Demo)](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo) | A painted raccoon town-building game with bots, bandits, caves, neighbors, fishing, pets, twenty couch games and my own banjo soundtrack | Windows, Linux, Android | [v1.14.0](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#get-the-demo) |
+| [Eeffoc's Kingdom (Demo)](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo) | A painted raccoon town-building game with bots, bandits, caves, neighbors, fishing, pets, thirty-four couch games and my own banjo soundtrack | Windows, Linux, Android | [v1.15.0](https://github.com/AWFordJr/Eeffocs-Kingdom-Demo#get-the-demo) |
 | [Tony Ford's Swarm Surge](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge) | An offline top-down horde shooter with bosses, perks and daily runs | Windows, Linux, Android | [v1.5.4](https://github.com/AWFordJr/Tony-Fords-Swarm-Surge/releases/tag/v1.5.4) |
 | [Tony Ford's Crossroads Rites](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites) | A calm dark ritual puzzle game and The Wayfarer's Road story game, set to my own music | Windows, Linux, Android | [v4](https://github.com/AWFordJr/Tony-Fords-Crossroads-Rites/releases/tag/v4) |
 | [Tony Ford's Eclipse Relay](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay) | An offline space arcade game with ships, wingmates and survival swarms | Windows | [v1.0.0](https://github.com/AWFordJr/Tony-Fords-Eclipse-Relay/releases/tag/v1.0.0) |
